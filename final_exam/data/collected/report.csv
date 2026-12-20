@@ -1,0 +1,14 @@
+kind,target,severity,details
+cve,CVE-2014-6271,critical,CVSS 10.0
+cve,CVE-2021-44228,critical,CVSS 10.0
+cve,CVE-2020-1472,critical,CVSS 10.0
+cve,CVE-2024-4956,high,CVSS 7.5
+cve,CVE-2016-2183,high,CVSS 7.5
+http,127.0.0.1,medium,"UA-сканер, SQLi: /item.php?id=1+UNION+SELECT+1,2,3"
+http,127.0.0.1,medium,UA-сканер: /
+http,127.0.0.1,medium,UA-сканер: /admin/
+http,127.0.0.1,medium,traversal: /../../../../etc/passwd
+http,127.0.0.1,medium,UA-сканер: /phpmyadmin/
+http,127.0.0.1,medium,traversal: /cgi-bin/;cat%20/etc/passwd
+http,127.0.0.1,medium,UA-сканер: /?id=1%27%20OR%20%271%27=%271
+http,127.0.0.1,medium,UA-сканер: /index.php?x=1

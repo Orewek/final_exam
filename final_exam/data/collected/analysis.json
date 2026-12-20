@@ -1,0 +1,176 @@
+{
+  "log": "/home/socrates/university/final_exam/data/suricata/eve.json",
+  "events": 94,
+  "alerts": 3,
+  "cves": [
+    "CVE-2014-6271"
+  ],
+  "vulns_source": "встроенный демо-набор",
+  "dangerous_vulns": [
+    {
+      "cve": "CVE-2014-6271",
+      "found": true,
+      "cvss": 10.0,
+      "severity": "critical",
+      "epss": null,
+      "title": "CVE-2014-6271",
+      "band": "critical"
+    },
+    {
+      "cve": "CVE-2021-44228",
+      "found": true,
+      "cvss": 10.0,
+      "severity": "critical",
+      "epss": null,
+      "title": "CVE-2021-44228",
+      "band": "critical"
+    },
+    {
+      "cve": "CVE-2020-1472",
+      "found": true,
+      "cvss": 10.0,
+      "severity": "critical",
+      "epss": null,
+      "title": "CVE-2020-1472",
+      "band": "critical"
+    },
+    {
+      "cve": "CVE-2024-4956",
+      "found": true,
+      "cvss": 7.5,
+      "severity": "high",
+      "epss": null,
+      "title": "CVE-2024-4956",
+      "band": "high"
+    },
+    {
+      "cve": "CVE-2016-2183",
+      "found": true,
+      "cvss": 7.5,
+      "severity": "high",
+      "epss": null,
+      "title": "CVE-2016-2183",
+      "band": "high"
+    }
+  ],
+  "suspicious_ips": [
+    {
+      "src": "127.0.0.1",
+      "events": 56,
+      "dests": 3,
+      "ports": 8,
+      "bytes": 22625.0,
+      "score": 1
+    }
+  ],
+  "dns": {
+    "unique": 3,
+    "dga_like": []
+  },
+  "http_suspicious": [
+    {
+      "ts": "2026-12-20T20:08:43.184558+0300",
+      "type": "http",
+      "src": "127.0.0.1",
+      "dst": "127.0.0.1",
+      "port": 8080,
+      "dns": NaN,
+      "host": "127.0.0.1",
+      "url": "/item.php?id=1+UNION+SELECT+1,2,3",
+      "ua": "sqlmap/1.8",
+      "bytes": NaN,
+      "why": "UA-сканер, SQLi"
+    },
+    {
+      "ts": "2026-12-20T20:08:43.204901+0300",
+      "type": "http",
+      "src": "127.0.0.1",
+      "dst": "127.0.0.1",
+      "port": 8080,
+      "dns": NaN,
+      "host": "127.0.0.1",
+      "url": "/",
+      "ua": "Nmap Scripting Engine",
+      "bytes": NaN,
+      "why": "UA-сканер"
+    },
+    {
+      "ts": "2026-12-20T20:07:55.980121+0300",
+      "type": "http",
+      "src": "127.0.0.1",
+      "dst": "127.0.0.1",
+      "port": 8080,
+      "dns": NaN,
+      "host": "127.0.0.1",
+      "url": "/admin/",
+      "ua": "Nikto/2.5.0",
+      "bytes": NaN,
+      "why": "UA-сканер"
+    },
+    {
+      "ts": "2026-12-20T20:07:55.976121+0300",
+      "type": "http",
+      "src": "127.0.0.1",
+      "dst": "127.0.0.1",
+      "port": 8080,
+      "dns": NaN,
+      "host": "127.0.0.1",
+      "url": "/../../../../etc/passwd",
+      "ua": "curl/8.24.0",
+      "bytes": NaN,
+      "why": "traversal"
+    },
+    {
+      "ts": "2026-12-20T20:08:43.213500+0300",
+      "type": "http",
+      "src": "127.0.0.1",
+      "dst": "127.0.0.1",
+      "port": 8080,
+      "dns": NaN,
+      "host": "127.0.0.1",
+      "url": "/phpmyadmin/",
+      "ua": "masscan/1.3",
+      "bytes": NaN,
+      "why": "UA-сканер"
+    },
+    {
+      "ts": "2026-12-20T20:08:43.209367+0300",
+      "type": "http",
+      "src": "127.0.0.1",
+      "dst": "127.0.0.1",
+      "port": 8080,
+      "dns": NaN,
+      "host": "127.0.0.1",
+      "url": "/cgi-bin/;cat%20/etc/passwd",
+      "ua": "curl/8.24.0",
+      "bytes": NaN,
+      "why": "traversal"
+    },
+    {
+      "ts": "2026-12-20T20:07:55.984136+0300",
+      "type": "http",
+      "src": "127.0.0.1",
+      "dst": "127.0.0.1",
+      "port": 8080,
+      "dns": NaN,
+      "host": "127.0.0.1",
+      "url": "/?id=1%27%20OR%20%271%27=%271",
+      "ua": "sqlmap/1.8#stable",
+      "bytes": NaN,
+      "why": "UA-сканер"
+    },
+    {
+      "ts": "2026-12-20T20:08:43.180060+0300",
+      "type": "http",
+      "src": "127.0.0.1",
+      "dst": "127.0.0.1",
+      "port": 8080,
+      "dns": NaN,
+      "host": "127.0.0.1",
+      "url": "/index.php?x=1",
+      "ua": "Nikto/2.5.0",
+      "bytes": NaN,
+      "why": "UA-сканер"
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "threats": [
+    {
+      "kind": "cve",
+      "target": "CVE-2014-6271",
+      "severity": "critical",
+      "details": "CVSS 10.0"
+    },
+    {
+      "kind": "cve",
+      "target": "CVE-2021-44228",
+      "severity": "critical",
+      "details": "CVSS 10.0"
+    },
+    {
+      "kind": "cve",
+      "target": "CVE-2020-1472",
+      "severity": "critical",
+      "details": "CVSS 10.0"
+    },
+    {
+      "kind": "cve",
+      "target": "CVE-2024-4956",
+      "severity": "high",
+      "details": "CVSS 7.5"
+    },
+    {
+      "kind": "cve",
+      "target": "CVE-2016-2183",
+      "severity": "high",
+      "details": "CVSS 7.5"
+    },
+    {
+      "kind": "http",
+      "target": "127.0.0.1",
+      "severity": "medium",
+      "details": "UA-сканер, SQLi: /item.php?id=1+UNION+SELECT+1,2,3"
+    },
+    {
+      "kind": "http",
+      "target": "127.0.0.1",
+      "severity": "medium",
+      "details": "UA-сканер: /"
+    },
+    {
+      "kind": "http",
+      "target": "127.0.0.1",
+      "severity": "medium",
+      "details": "UA-сканер: /admin/"
+    },
+    {
+      "kind": "http",
+      "target": "127.0.0.1",
+      "severity": "medium",
+      "details": "traversal: /../../../../etc/passwd"
+    },
+    {
+      "kind": "http",
+      "target": "127.0.0.1",
+      "severity": "medium",
+      "details": "UA-сканер: /phpmyadmin/"
+    },
+    {
+      "kind": "http",
+      "target": "127.0.0.1",
+      "severity": "medium",
+      "details": "traversal: /cgi-bin/;cat%20/etc/passwd"
+    },
+    {
+      "kind": "http",
+      "target": "127.0.0.1",
+      "severity": "medium",
+      "details": "UA-сканер: /?id=1%27%20OR%20%271%27=%271"
+    },
+    {
+      "kind": "http",
+      "target": "127.0.0.1",
+      "severity": "medium",
+      "details": "UA-сканер: /index.php?x=1"
+    }
+  ],
+  "actions": [
+    {
+      "action": "alert",
+      "target": "CVE-2014-6271",
+      "kind": "cve"
+    },
+    {
+      "action": "alert",
+      "target": "CVE-2021-44228",
+      "kind": "cve"
+    },
+    {
+      "action": "alert",
+      "target": "CVE-2020-1472",
+      "kind": "cve"
+    },
+    {
+      "action": "alert",
+      "target": "CVE-2024-4956",
+      "kind": "cve"
+    },
+    {
+      "action": "alert",
+      "target": "CVE-2016-2183",
+      "kind": "cve"
+    },
+    {
+      "action": "alert",
+      "target": "127.0.0.1",
+      "kind": "http"
+    },
+    {
+      "action": "alert",
+      "target": "127.0.0.1",
+      "kind": "http"
+    },
+    {
+      "action": "alert",
+      "target": "127.0.0.1",
+      "kind": "http"
+    },
+    {
+      "action": "alert",
+      "target": "127.0.0.1",
+      "kind": "http"
+    },
+    {
+      "action": "alert",
+      "target": "127.0.0.1",
+      "kind": "http"
+    },
+    {
+      "action": "alert",
+      "target": "127.0.0.1",
+      "kind": "http"
+    },
+    {
+      "action": "alert",
+      "target": "127.0.0.1",
+      "kind": "http"
+    },
+    {
+      "action": "alert",
+      "target": "127.0.0.1",
+      "kind": "http"
+    },
+    {
+      "action": "block_ip (демонстрация)",
+      "target": "203.0.113.10"
+    }
+  ]
+}

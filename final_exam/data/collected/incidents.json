@@ -4,31 +4,7 @@
       "kind": "cve",
       "target": "CVE-2014-6271",
       "severity": "critical",
-      "details": "CVSS 10.0"
-    },
-    {
-      "kind": "cve",
-      "target": "CVE-2021-44228",
-      "severity": "critical",
-      "details": "CVSS 10.0"
-    },
-    {
-      "kind": "cve",
-      "target": "CVE-2020-1472",
-      "severity": "critical",
-      "details": "CVSS 10.0"
-    },
-    {
-      "kind": "cve",
-      "target": "CVE-2024-4956",
-      "severity": "high",
-      "details": "CVSS 7.5"
-    },
-    {
-      "kind": "cve",
-      "target": "CVE-2016-2183",
-      "severity": "high",
-      "details": "CVSS 7.5"
+      "details": "CVSS 9.8"
     },
     {
       "kind": "http",
@@ -83,26 +59,6 @@
     {
       "action": "alert",
       "target": "CVE-2014-6271",
-      "kind": "cve"
-    },
-    {
-      "action": "alert",
-      "target": "CVE-2021-44228",
-      "kind": "cve"
-    },
-    {
-      "action": "alert",
-      "target": "CVE-2020-1472",
-      "kind": "cve"
-    },
-    {
-      "action": "alert",
-      "target": "CVE-2024-4956",
-      "kind": "cve"
-    },
-    {
-      "action": "alert",
-      "target": "CVE-2016-2183",
       "kind": "cve"
     },
     {

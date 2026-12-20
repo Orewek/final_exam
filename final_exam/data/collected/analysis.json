@@ -5,52 +5,16 @@
   "cves": [
     "CVE-2014-6271"
   ],
-  "vulns_source": "встроенный демо-набор",
+  "vulns_source": "NVD API (Vulners недоступен)",
   "dangerous_vulns": [
     {
       "cve": "CVE-2014-6271",
       "found": true,
-      "cvss": 10.0,
-      "severity": "critical",
-      "epss": null,
+      "cvss": 9.8,
+      "severity": "CRITICAL",
       "title": "CVE-2014-6271",
+      "epss": null,
       "band": "critical"
-    },
-    {
-      "cve": "CVE-2021-44228",
-      "found": true,
-      "cvss": 10.0,
-      "severity": "critical",
-      "epss": null,
-      "title": "CVE-2021-44228",
-      "band": "critical"
-    },
-    {
-      "cve": "CVE-2020-1472",
-      "found": true,
-      "cvss": 10.0,
-      "severity": "critical",
-      "epss": null,
-      "title": "CVE-2020-1472",
-      "band": "critical"
-    },
-    {
-      "cve": "CVE-2024-4956",
-      "found": true,
-      "cvss": 7.5,
-      "severity": "high",
-      "epss": null,
-      "title": "CVE-2024-4956",
-      "band": "high"
-    },
-    {
-      "cve": "CVE-2016-2183",
-      "found": true,
-      "cvss": 7.5,
-      "severity": "high",
-      "epss": null,
-      "title": "CVE-2016-2183",
-      "band": "high"
     }
   ],
   "suspicious_ips": [
